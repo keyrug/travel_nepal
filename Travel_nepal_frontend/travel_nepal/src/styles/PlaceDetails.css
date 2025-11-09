@@ -1,0 +1,138 @@
+.place-details {
+  max-width: 1400px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  font-family: "Segoe UI", sans-serif;
+  animation: fadeSlideUp 0.5s ease;
+}
+
+.place-details h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #203a43;
+  margin-bottom: 1rem;
+  position: relative;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.place-details h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  border-radius: 2px;
+  animation: growLine 0.6s ease;
+}
+
+.image-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.place-image {
+  width: 100%;
+  max-width: 1000px;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.place-image:hover {
+  transform: scale(1.02);
+}
+
+.rich-description {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 2rem;
+  padding: 1rem 1.5rem; /* ⬅️ adds inner spacing */
+  background-color: #f9f9f9;
+}
+
+.rich-description img {
+  display: block;
+  margin: 1rem auto;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* .attractions h3 {
+  font-size: 1.6rem;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: #34495e;
+  font-weight: 600;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 0.5rem;
+} */
+
+.attractions {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.else-text {
+  font-style: italic;
+  color: #888;
+  font-size: 15px;
+}
+
+/* ✨ Animations */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes growLine {
+  from {
+    width: 0;
+  }
+  to {
+    width: 60px;
+  }
+}
+
+/* 📱 Mobile responsiveness */
+@media (max-width: 600px) {
+  .place-details {
+    padding: 1rem;
+  }
+
+  .place-details h2 {
+    font-size: 1.8rem;
+  }
+
+  .attractions h3 {
+    font-size: 1.3rem;
+  }
+
+  .rich-description {
+    font-size: 0.95rem;
+  }
+
+  .attractions {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}

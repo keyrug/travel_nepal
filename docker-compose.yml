@@ -1,0 +1,20 @@
+services:
+  backend:
+    build: ./travel_nepal_backend
+    container_name: travel_nepal_backend
+    ports:
+      - "5000:5000"
+    env_file:
+      - ./travel_nepal_backend/.env
+    volumes:
+      - ./travel_nepal_backend/uploads:/app/uploads
+
+  frontend:
+    build: ./travel_nepal_frontend/travel_nepal
+    container_name: travel_nepal_frontend
+    ports:
+      - "3000:80"
+    env_file:
+      - ./travel_nepal_frontend/travel_nepal/.env
+    depends_on:
+      - backend

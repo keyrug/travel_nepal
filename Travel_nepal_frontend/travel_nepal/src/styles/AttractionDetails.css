@@ -1,0 +1,153 @@
+.attraction-details {
+  max-width: 1400px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  font-family: "Segoe UI", sans-serif;
+  animation: fadeSlideUp 0.5s ease;
+}
+
+.attraction-details h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #203a43;
+  margin-bottom: 1rem;
+  position: relative;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.attraction-details h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  border-radius: 2px;
+  animation: growLine 0.6s ease;
+}
+
+.image-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.attraction-image {
+  width: 100%;
+  max-width: 1000px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  aspect-ratio: 16/9;
+}
+
+.attraction-image:hover {
+  transform: scale(1.02);
+}
+
+.rich-description {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.5rem; /* ⬅️ adds inner spacing */
+  background-color: #f9f9f9;
+}
+.rich-description img {
+  width: 700px; /* ensures it doesn't overflow */
+  height: auto; /* maintains aspect ratio */
+  border-radius: 8px; /* optional: adds rounded corners */
+  margin: 1rem auto; /* spacing around image */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  align-items: center; /* optional: subtle shadow */
+}
+
+.location {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 2rem;
+  background: #f0f4f8;
+  padding: 0.75rem 1rem;
+  border-left: 4px solid #007bff;
+  border-radius: 6px;
+}
+
+.attraction-details h4 {
+  font-size: 1.5rem;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: #34495e;
+  font-weight: 700;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 0.5rem;
+}
+
+.hotels,
+.attractions {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.else-text {
+  font-style: italic;
+  color: #888;
+  font-size: 15px;
+}
+
+/* ✨ Animations */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes growLine {
+  from {
+    width: 0;
+  }
+  to {
+    width: 60px;
+  }
+}
+
+/* 📱 Mobile responsiveness */
+@media (max-width: 600px) {
+  .attraction-details {
+    padding: 1rem;
+  }
+
+  .attraction-details h2 {
+    font-size: 1.8rem;
+  }
+
+  .attraction-details h3 {
+    font-size: 1.3rem;
+  }
+
+  .rich-description {
+    font-size: 0.95rem;
+  }
+
+  .location {
+    font-size: 0.95rem;
+  }
+
+  .hotels,
+  .attractions {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}

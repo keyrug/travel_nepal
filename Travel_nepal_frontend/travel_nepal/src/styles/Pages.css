@@ -1,0 +1,81 @@
+.page-container {
+  padding: 2rem;
+  max-width: 1400px;
+  margin: auto;
+}
+
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.end-of-results {
+  text-align: center;
+  margin: 2rem 0;
+  font-style: italic;
+  color: #666;
+}
+
+/* ✨ Styled heading like Home page */
+.page-container h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #203a43;
+  margin-bottom: 1rem;
+  position: relative;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-family: "Segoe UI", sans-serif;
+  animation: fadeSlideUp 0.6s ease;
+  text-align: left;
+}
+
+.page-container h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  border-radius: 2px;
+  animation: growLine 0.6s ease;
+}
+
+/* Animations */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes growLine {
+  from {
+    width: 0;
+  }
+  to {
+    width: 60px;
+  }
+}
+
+/* 📱 Mobile responsiveness */
+@media (max-width: 600px) {
+  .page-container {
+    padding: 1rem;
+  }
+
+  .card-list {
+    gap: 0.75rem;
+  }
+
+  .end-of-results {
+    font-size: 0.9rem;
+  }
+}

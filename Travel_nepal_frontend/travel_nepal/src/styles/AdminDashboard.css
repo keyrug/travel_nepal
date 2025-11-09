@@ -1,0 +1,108 @@
+.admin-dashboard {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #fdfdfd;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.admin-dashboard h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #2c3e50;
+}
+
+.admin-dashboard section {
+  margin-bottom: 3rem;
+  padding: 1.5rem 2rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.admin-dashboard section h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: #34495e;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 0.5rem;
+}
+
+.admin-dashboard input,
+.admin-dashboard select {
+  display: block;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.admin-dashboard input:focus,
+.admin-dashboard select:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+  outline: none;
+}
+
+.admin-dashboard .ql-container {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 1rem;
+  background-color: #fff;
+}
+
+.admin-dashboard .ql-toolbar {
+  border-radius: 8px 8px 0 0;
+  background-color: #f0f0f0;
+}
+
+.admin-dashboard .ql-editor {
+  min-height: 150px;
+  font-size: 1rem;
+  line-height: 1.6;
+  padding: 1rem;
+}
+
+.admin-dashboard button {
+  background-color: #3498db;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.admin-dashboard button:hover {
+  background-color: #2980b9;
+  transform: translateY(-1px);
+}
+
+.admin-dashboard button:active {
+  transform: translateY(0);
+}
+
+.list-dashboard-link {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #0077cc;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.list-dashboard-link:hover {
+  background-color: #005fa3;
+}
